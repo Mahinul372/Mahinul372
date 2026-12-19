@@ -18,7 +18,7 @@
 <br />
 <br />
 
-**Computer Science graduate · Undergraduate researcher · Dhaka, Bangladesh**
+**Computer Science graduate · Analyst, Data Solutions · Undergraduate researcher · Dhaka, Bangladesh**
 
 </div>
 
