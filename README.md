@@ -53,16 +53,6 @@ A controlled comparison of Traditional Analog Ensemble, Deep-AnEn-Regression, De
 - Built and evaluated experiments on **1-year and 8-year-10-month archives**
 - Long archive: **77,448 hourly records** and **1,286 severe test events**
 - Used chronological splits, RMSE, CRPS, Diebold–Mariano tests, calibration analysis, and nested-archive experiments
-- Prepared the study as an AMS-format research manuscript
-
-### 🔥 [Spatiotemporal Wildfire Spread Forecasting](https://github.com/Mahinul372/spatiotemporal-wildfire-spread-forecasting)
-
-An ongoing GeoAI study of next-day wildfire spread forecasting using the WildfireSpreadTS dataset.
-
-- Comparing **TD-FusionUNet, UTAE, and Compact ConvLSTM-UNet**
-- Testing 1-day, 3-day, and 5-day temporal-context windows
-- Event-disjoint evaluation with explicit handling of extreme class imbalance
-- Focused on whether additional temporal history improves forecasting beyond the current fire map
 
 ### 📊 [Customer Churn Prediction](https://github.com/Mahinul372/Customer-churn-prediction)
 
