@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Mahinul Hoque Mahi — Machine Learning, AI Research and Data Analysis</title>
+  <desc id="desc">A dark blue research banner with abstract geospatial contours and connected data points.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b2440"/>
+      <stop offset="1" stop-color="#123b5c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#glow)"/>
+
+  <!-- Abstract geospatial contours -->
+  <g fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="1.6">
+    <path d="M720 292 C790 210 835 245 900 165 C955 98 1030 105 1185 35"/>
+    <path d="M690 320 C770 225 830 270 910 185 C975 116 1055 128 1200 65"/>
+    <path d="M755 320 C820 245 870 275 940 205 C1005 140 1080 155 1200 105"/>
+    <path d="M820 320 C875 265 920 292 980 235 C1035 183 1110 198 1200 155"/>
+    <path d="M890 320 C935 282 970 300 1025 255 C1075 215 1140 232 1200 205"/>
+  </g>
+
+  <!-- Connected research/data points -->
+  <g stroke="#67e8f9" stroke-opacity="0.55" stroke-width="1.5">
+    <path d="M812 238 L886 178 L958 205 L1032 128 L1112 158"/>
+    <path d="M886 178 L940 108 L1032 128"/>
+    <path d="M958 205 L1018 262 L1112 158"/>
+  </g>
+  <g fill="#e0f2fe">
+    <circle cx="812" cy="238" r="5"/>
+    <circle cx="886" cy="178" r="6"/>
+    <circle cx="940" cy="108" r="5"/>
+    <circle cx="958" cy="205" r="6"/>
+    <circle cx="1018" cy="262" r="5"/>
+    <circle cx="1032" cy="128" r="7"/>
+    <circle cx="1112" cy="158" r="5"/>
+  </g>
+  <g fill="none" stroke="#2dd4bf" stroke-opacity="0.75">
+    <circle cx="886" cy="178" r="13"/>
+    <circle cx="1032" cy="128" r="16"/>
+    <circle cx="958" cy="205" r="12"/>
+  </g>
+
+  <text x="72" y="82" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#7dd3fc">HELLO, I'M</text>
+  <text x="70" y="145" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">Mahinul Hoque Mahi</text>
+  <rect x="73" y="170" width="118" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="72" y="215" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="650" fill="#dbeafe">Machine Learning · AI Research · Data Analysis</text>
+  <text x="72" y="255" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#a8c3dc">GeoAI, environmental forecasting, computer vision and reinforcement learning</text>
+</svg>
